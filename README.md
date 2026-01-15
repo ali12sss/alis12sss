@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **HTML and CSS**
 
-- 👯 I’m looking to collaborate on [Devlix WM 2.0](https://github.com/Mhd12e/devlix)
+- 👯 I’m looking to collaborate on [Devlix WM 2.0](https://github.com/mhd12e/devlix-wm)
 
 - 💬 Ask me about **Linux**
 
